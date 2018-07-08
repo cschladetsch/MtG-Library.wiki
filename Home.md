@@ -4,5 +4,5 @@
 
 ## Exporting
 Can export to:
-* [Tappedout.com](www.tappedout.com)
+* [Tappedout.com](http://www.tappedout.com)
 
